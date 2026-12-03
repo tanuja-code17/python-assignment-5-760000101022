@@ -1,0 +1,8 @@
+f = open("sample.txt", "r+")
+print("Initial content:")
+print(f.read())
+f.write("\nAppended line using r+ mode.")
+f.seek(0)
+print("Updated content:")
+print(f.read())
+f.close()

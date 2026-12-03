@@ -1,0 +1,5 @@
+f = open("sample.txt", "r")
+print("File opened in read mode.")
+data = f.read()
+print(data)
+f.close()

@@ -1,0 +1,6 @@
+f = open("sample.txt", "r")
+print("Initial position:", f.tell())
+f.seek(5)
+print("Position after seek(5):", f.tell())
+print("Data from position 5:", f.read())
+f.close()

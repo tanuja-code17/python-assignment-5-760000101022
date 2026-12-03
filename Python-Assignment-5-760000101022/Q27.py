@@ -1,0 +1,5 @@
+f = open("sample.txt", "r")
+print("Initial pointer position:", f.tell())
+data = f.read(10)
+print("After reading 10 characters pointer position:", f.tell())
+f.close()

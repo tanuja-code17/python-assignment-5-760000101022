@@ -1,0 +1,9 @@
+Hello!
+Student Name: TANUJA
+Roll Number: 760000101022
+Branch: CSE
+University: VMSBUTU
+City: Dehradun
+Python is simple and easy to learn.
+Practice makes a student perfect.
+Have a wonderful day!

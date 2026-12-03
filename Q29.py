@@ -1,0 +1,6 @@
+pos = int(input("Enter pointer position: "))
+f = open("sample.txt", "r")
+f.seek(pos)
+print("Data from position", pos, ":")
+print(f.read())
+f.close()
