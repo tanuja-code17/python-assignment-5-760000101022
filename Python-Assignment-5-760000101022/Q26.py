@@ -1,6 +1,0 @@
-f = open("aplus_demo.txt", "a+")
-f.write("Writing with a+ mode.\n")
-f.seek(0)
-print("Reading from a+ file:")
-print(f.read())
-f.close()

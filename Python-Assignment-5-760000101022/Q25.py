@@ -1,6 +1,0 @@
-f = open("wplus_demo.txt", "w+")
-f.write("Writing in w+ mode.\nSecond line.")
-f.seek(0)
-print("Reading content in w+ mode:")
-print(f.read())
-f.close()

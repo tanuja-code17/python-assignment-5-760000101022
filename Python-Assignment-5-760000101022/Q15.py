@@ -1,5 +1,0 @@
-text = input("Enter text to append: ")
-f = open("sample.txt", "a")
-f.write("\n" + text)
-f.close()
-print("Text appended successfully.")

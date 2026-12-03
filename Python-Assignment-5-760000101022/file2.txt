@@ -1,4 +1,0 @@
-This is the second file.
-Branch: CSE
-City: Dehradun
-University: VMSBUTU
